@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-surface text-slate-900;
+}
+
+main {
+  @apply max-w-5xl mx-auto p-4 md:p-8;
+}
+
+.card {
+  @apply bg-white rounded-xl border border-slate-200 p-4 md:p-6 shadow-sm;
+}
+
+.label {
+  @apply text-sm font-semibold text-slate-700;
+}
+
+.input,
+.select,
+.textarea {
+  @apply mt-1 w-full rounded-lg border border-slate-300 p-3 text-base focus:border-primary focus:outline-none focus:ring-2 focus:ring-blue-200;
+}
+
+.btn {
+  @apply inline-flex items-center justify-center rounded-lg px-4 py-3 font-semibold transition;
+}
+
+.btn-primary {
+  @apply btn bg-primary text-white hover:bg-blue-800;
+}
+
+.btn-secondary {
+  @apply btn bg-slate-200 text-slate-900 hover:bg-slate-300;
+}
+
+.btn-danger {
+  @apply btn bg-red-600 text-white hover:bg-red-700;
+}
